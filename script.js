@@ -44,7 +44,7 @@ const certsData = {
         tag: "Cloud & AI",
         id: "OCI-AI-2025-001",
         img: "https://files.catbox.moe/42jftf.jpg",
-        verify: "https://www.linkedin.com/in/gayatri-ghogare-b86948330/"
+        verify: "https://catalog-education.oracle.com/pls/certview/sharebadge?id=A53038529CC2A6F45729B7E3B3886C2EA3F1A22E74533F8EE67AF61CFA6DCB22"
     },
     2: {
         title: "Android Developer Virtual Internship",
@@ -94,7 +94,7 @@ const certsData = {
         tag: "AI & ML",
         id: "4c099902005e37030e9a",
         img: "https://media.licdn.com/dms/image/v2/D5622AQECgq9hpIjmSg/feedshare-image-high-res/B56Z6dTXYAHUAU-/0/1780755560147?e=1784160000&v=beta&t=AFueRTaYpgN63AUZHrqeJ0xRTEi0LY-_QgwZ-SW9Gys",
-        verify: "https://certificate.eduskillsfoundation.org/credential/4c099902005e37030e9a"
+        verify: "https://certificate.eduskillsfoundation.org/verify/4c099902005e37030e9a/4c099902005e37030e9a"
     },
     7: {
         title: "Gen AI Exchange Hackathon 2025",
