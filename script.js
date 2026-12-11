@@ -31,7 +31,7 @@ const projects = [
       'Zero server latency using WebAssembly',
       'Seamless multi-file media merging in the browser'
     ],
-    tech: ['React', 'FFmpeg.wasm', 'WebAssembly'],
+    tech: ['HTML','CSS','Piper', 'FFmpeg.wasm', 'WebAssembly'],
     demo: 'https://opti-hub3.vercel.app/',
     demoLabel: 'Live Demo',
     github: 'https://github.com/gayatridot/OptiHub3'
