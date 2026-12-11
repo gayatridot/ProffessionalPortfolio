@@ -23,7 +23,7 @@ const projects = [
     category: 'web',
     tag: 'Full-Stack / WebAssembly / Media',
     title: 'OptiHub3',
-    image: 'https://github.com/user-attachments/assets/c5bd3a4a-21bd-49d2-8cf5-2cb116f511f7',
+    image: 'https://github.com/user-attachments/assets/30533311-272d-4105-a168-24584123de8f',
     alt: 'OptiHub3 Browser Media Toolkit',
     description: 'Browser-based audio and video compression and merging toolkit running 100% client-side with zero server latency.',
     features: [
