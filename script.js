@@ -38,7 +38,7 @@ const projects = [
   },
    { category: 'android', tag: 'Android / Kotlin / ML', title: 'Human Emotions Analyzer', image: 'assets/project-emotions.png', alt: 'Human Emotions Analyzer', description: 'An Android application that uses machine learning to detect emotional states from voice and text inputs.', features: ['Real-time voice sentiment analysis', 'Text-based emotion scoring', 'Kotlin-first clean architecture'], tech: ['Kotlin', 'NLP API', 'Android Studio'], demo: 'https://www.linkedin.com/posts/gayatri-ghogare-b86948330_emotionsense-real-time-emotion-scoring-activity-7436373978979475456-97zq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFNu7JYBym-82SehqZkuATdw8gtkShMRLkY', demoLabel: 'View Demo', github: 'https://github.com/gayatridot/HumanEmotions' },
   { category: 'android', tag: 'Android / API', title: 'Recipe Genie', image: 'assets/recipeapp.jpeg', alt: 'Recipe Genie', description: 'Android app using TheMealDB API to suggest recipes based on ingredients the user has on hand.', features: ['Dynamic API data fetching', 'Ingredient-based filtering logic', 'Smooth transition animations'], tech: ['Kotlin', 'Retrofit', 'TheMealDB API'], demo: 'https://www.linkedin.com/posts/gayatri-ghogare-b86948330_androiddevelopment-apiintegration-recyclerview-activity-7422984662119104512-SCcC?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFNu7JYBym-82SehqZkuATdw8gtkShMRLkY', demoLabel: 'View Demo', github: 'https://github.com/gayatridot/RecipieGenie' },
-  { category: 'android', tag: 'Android / Productivity', title: 'Study Suite', image: 'https://files.catbox.moe/p4pjew.jpeg', alt: 'Study App', description: 'A comprehensive student productivity app with quizzes, notes, and task management.', features: ['Firebase-synced todo list', 'Interactive quiz engine', 'Progress tracking dashboard'], tech: ['Kotlin', 'Firebase', 'XML Layouts'], demo: 'https://drive.google.com/file/d/1VkMVqXpv0riodtzRByZFA4hn9MD5dvag/view?usp=sharing', demoLabel: 'Watch Demo', github: 'https://github.com/gayatridot/StudyApp' },
+  { category: 'android', tag: 'Android / Productivity', title: 'Study Suite', image: 'https://files.catbox.moe/p4pjew.jpeg', alt: 'Study App', description: 'Led team to 3rd Place @ GDG TechSprint with this quiz, notes & task planner app.', features: ['Firebase-synced todo list', 'Interactive quiz engine', 'Progress tracking dashboard'], tech: ['Kotlin', 'Firebase', 'XML Layouts'], demo: 'https://drive.google.com/file/d/1VkMVqXpv0riodtzRByZFA4hn9MD5dvag/view?usp=sharing', demoLabel: 'Watch Demo', github: 'https://github.com/gayatridot/StudyApp' },
   { category: 'android', tag: 'Android / Productivity', title: 'To-Do List App v1.0', image: 'https://files.catbox.moe/i1yalb.JPG', alt: 'To-Do List App', description: 'A simple and elegant application to organize tasks, set reminders, and manage your schedule with ease.', features: ['Task sorting by priority & time', 'Smart Reminders & Notifications', 'Chatbot assistant integration (Beta)'], tech: ['Kotlin', 'XML', 'Room DB', 'Jetpack Components Notifications', 'AlarmManager'], demo: '#', demoLabel: 'Watch Demo', github: 'https://github.com/gayatridot/To-Do-List' },
   { category: 'web', tag: 'Web / Firebase / AI', title: 'VenueShield AI', image: 'assets/project-venueshield.png', alt: 'VenueShield AI', description: 'A full-stack crisis management platform designed for large venue safety and emergency response orchestration.', features: ['Real-time emergency override system', 'Firebase Auth & Firestore integration', 'Deployed on Google Cloud Run for high availability'], tech: ['JavaScript', 'Firebase', 'Cloud Functions'], demo: 'https://smart-venue-navigator-842080432300.us-central1.run.app/', demoLabel: 'Live Demo', github: 'https://github.com/gayatridot/VenueShield-AI-Crisis-Response' },
   { category: 'ai', tag: 'AI / Election / Web', title: 'MatData Assistant', image: 'assets/project-matdata.png', alt: 'MatData Assistant', description: 'AI-powered guidance assistant helping first-time Indian voters navigate the registration and voting process.', features: ['Natural Language Processing (NLP) integration', 'Location-based polling station discovery', 'Interactive documentation generator'], tech: ['AI Models', 'Google Maps API', 'Google Cloud Run'], demo: 'https://matdaata-assistant-359744423304.us-central1.run.app/', demoLabel: 'Live Demo', github: 'https://github.com/gayatridot/Matdata' },
@@ -66,19 +66,64 @@ const projects = [
 ];
 
 const skillGroups = [
-  { title: 'Frontend Ecosystem', items: ['JavaScript (ES6+)', 'HTML5 & CSS3', 'Responsive Design', 'REST APIs'] },
+  { title: 'Frontend Ecosystem', items: ['React','TypeScript','Node.js','Tailwind CSS','JavaScript (ES6+)', 'HTML5 & CSS3', 'Responsive Design', 'REST APIs'] },
   { title: 'Mobile Development', items: ['Kotlin', 'Java', 'Android Studio', 'Jetpack Compose', 'Firebase SDK', 'MVVM Architecture', 'Push Notifications'] },
-  { title: 'AI & Data Science', items: ['Python', 'Prompt Engineering', 'Generative AI', 'MongoDB / MySQL'] },
+  { title: 'AI & Data Science', items: ['Python','Automation', 'Prompt Engineering', 'Generative AI', 'MongoDB / MySQL'] },
   { title: 'Cloud & DevOps', items: ['Google Cloud (GCP)', 'Google Cloud Run', 'Git & GitHub', 'Docker', 'Firebase', 'Vercel'] }
 ];
 
 const certs = [
   { title: 'Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate', logo: 'https://upload.wikimedia.org/wikipedia/commons/5/50/Oracle_logo.svg', logoAlt: 'Oracle', user: 'Gayatri Ghogare', org: 'Oracle University | Oracle Certified', dataTitle: 'Oracle Certified AI Foundations Associate', dataOrg: 'Oracle University', date: 'September 2025', desc: 'Certified in Oracle Cloud Infrastructure (OCI) AI services, including machine learning fundamentals, natural language processing, and computer vision models.', tag: 'Cloud & AI', id: 'OCI-AI-2025-001', img: 'https://files.catbox.moe/42jftf.jpg', verify: 'https://catalog-education.oracle.com/pls/certview/sharebadge?id=A53038529CC2A6F45729B7E3B3886C2EA3F1A22E74533F8EE67AF61CFA6DCB22' },
   { title: 'Android Developer Virtual Internship', logo: 'https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg', logoAlt: 'Google', user: 'Gayatri Arun Ghogare', org: 'Google for Developers | EduSkills', dataTitle: 'Android Developer Virtual Internship', dataOrg: 'Google for Developers | EduSkills', date: 'Dec 2025', desc: 'Completed an intensive internship focused on modern Android development, including Jetpack Compose, MVVM architecture, and high-performance mobile UI patterns.', tag: 'Mobile Development', id: '7a96b11531935a8d9e9a9030df384f48', img: 'https://files.catbox.moe/jz796x.PNG', verify: 'https://www.linkedin.com/in/gayatri-ghogare-b86948330/' },
+  {
+    title: 'GirlScript Summer of Code 2026 (Global Rank #115)',
+    logo: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLbqEh6zASG-wLgUP0AfxdMFPaAE6lvMMIOqNSOUgolQ&s=10',
+    logoAlt: 'GirlScript Summer of Code',
+    user: 'Gayatri Ghogare',
+    org: 'GirlScript Foundation | 75+ Merged PRs',
+    dataTitle: 'GirlScript Summer of Code 2026 (Global Rank #115)',
+    dataOrg: 'GirlScript Foundation',
+    date: 'October 2026',
+    desc: 'Achieved Global Rank #115 out of 47,900+ participants, merging 75+ pull requests and earning 15 badges across production open-source web and AI repositories.',
+    tag: 'Open Source',
+    id: 'GSSOC-2026-115',
+    img: 'blob:https://gssoc.girlscript.org/49d97dcd-f242-4d13-98a1-cffd4f812f3f', 
+    verify: 'https://gssoc.girlscript.org/profile/7b3663f7-5be3-4b3b-9833-db1c1ad49181'
+  },
+  {
+    title: '3rd Place — TechSprint GDG Open Innovation Hackathon',
+    logo: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSIxlxDzAz7vxKS0XAYkCEPDW6cKet2WSQ1jCHASzZuA&s',
+    logoAlt: 'Google Developer Groups',
+    user: 'Gayatri Ghogare',
+    org: 'Google Developer Groups (GDG) | SNJB\'s COE',
+    dataTitle: '3rd Place — TechSprint GDG Open Innovation Hackathon',
+    dataOrg: 'Google Developer Groups (GDG)',
+    date: 'July 2025',
+    desc: 'Led Team Visionary Creators to secure 3rd Place by architecting and pitching StudySuite, a full-featured Kotlin and Firebase Android productivity application.',
+    tag: 'Hackathon Winner',
+    id: 'GDG-TECHSPRINT-03',
+    img: 'https://github.com/user-attachments/assets/30a8039d-d364-4f1d-b011-00b48b27326a', 
+    verify: 'https://lnkd.in/p/dXiWcVZR'
+  },
   { title: 'Building an Image Editing Serverless Application', logo: 'https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg', logoAlt: 'AWS', user: 'Gayatri Ghogare', org: 'AWS | AI for Bharat | Workshop 3', dataTitle: 'Building an Image Editing Serverless Application', dataOrg: 'AWS | AI for Bharat', date: 'December 2025', desc: 'Developed a full-stack serverless application on AWS featuring AI-powered image editing, cloud-native storage, and scalable backend orchestration.', tag: 'Cloud Development', id: '2025H2S11AB-W300049', img: 'https://files.catbox.moe/x7uuzk.jpg', verify: 'https://www.linkedin.com/in/gayatri-ghogare-b86948330/' },
   { title: 'MongoDB Skill: CRUD Operations', logo: 'https://upload.wikimedia.org/wikipedia/commons/9/93/MongoDB_Logo.svg', logoAlt: 'MongoDB', user: 'Gayatri Ghogare', org: 'MongoDB, Inc.', issued: 'Issued: 04/04/2026', dataTitle: 'MongoDB Skill: CRUD Operations', dataOrg: 'MongoDB, Inc.', date: 'April 2026', desc: 'Earned a Proof of Completion badge for mastering Create, Read, Update, and Delete (CRUD) operations in MongoDB.', tag: 'Database', id: 'da8081-db68-47b2-a3bb-c2ce9e5776f0', img: 'https://media.licdn.com/dms/image/v2/D5622AQFLqY4lnw9_fg/feedshare-shrink_800/B56Z1x_ZCFJgAc-/0/1775733936489?e=1784160000&v=beta&t=1GCFJ70VprEp8qMAachDJFNkfzn5oHuBdiTc4qxH7rg', verify: 'https://www.credly.com/badges/ba08081-db68-47b2-a3bb-c2ce9e5776f0' },
   { title: 'Java (Basic) Skill Certification', logo: 'https://upload.wikimedia.org/wikipedia/commons/4/40/HackerRank_Icon-1000px.png', logoAlt: 'HackerRank', user: 'Gayatri Ghogare', org: 'HackerRank Certification Test', dataTitle: 'Java (Basic) Skill Certification', dataOrg: 'HackerRank', date: 'November 2025', desc: 'Validated deep understanding of Java fundamentals, object-oriented programming, and complex algorithmic problem-solving through rigorous assessment.', tag: 'Programming', id: 'F6C3FAACBDO', img: 'https://files.catbox.moe/xohs4d.png', verify: 'https://www.linkedin.com/in/gayatri-ghogare-b86948330/' },
   { title: 'AI-ML Virtual Internship (Grade A)', logo: 'https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg', logoAlt: 'Google for Developers', user: 'Gayatri Arun Ghogare', org: 'EduSkills | Supported by Google for Developers', issued: 'Issued: 01/06/2026', dataTitle: 'AI-ML Virtual Internship', dataOrg: 'EduSkills | Google for Developers', date: 'June 2026', desc: 'Successfully completed an 8-week intensive program covering TensorFlow neural networks, object detection, product image search, and image classification models with a Grade A evaluation.', tag: 'AI & ML', id: '4c099902005e37030e9a', img: 'https://media.licdn.com/dms/image/v2/D5622AQECgq9hpIjmSg/feedshare-image-high-res/B56Z6dTXYAHUAU-/0/1780755560147?e=1784160000&v=beta&t=AFueRTaYpgN63AUZHrqeJ0xRTEi0LY-_QgwZ-SW9Gys', verify: 'https://certificate.eduskillsfoundation.org/verify/4c099902005e37030e9a/4c099902005e37030e9a' },
+ {
+    title: '1st Rank — Department of Civil Engineering',
+    logo: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStxc9iNFvOHfVHBH41O8KS-y8DVX_3cfU9rKFyMU85FBhlYtB51AQabQ&s=10', 
+    logoAlt: 'Department of Civil Engineering',
+    user: 'Gayatri Ghogare',
+    org: 'Department of Civil Engineering | SNJB\'s COE',
+    dataTitle: '1st Rank — Department of Civil Engineering',
+    dataOrg: 'SNJB\'s Late Sau. Kantabai Bhavarlalji Jain College of Engineering',
+    date: '2025', 
+    desc: 'Secured 1st Rank in the Department of Civil Engineering for outstanding academic performance, technical proficiency, and consistent excellence across core structural and engineering coursework.',
+    tag: 'Academic Excellence',
+    id: 'CIVIL-RANK-01',
+    img: 'https://github.com/user-attachments/assets/01c6eb4e-d630-4253-81b9-cbd9ecdffa37', 
+    verify: 'https://github.com/user-attachments/assets/01c6eb4e-d630-4253-81b9-cbd9ecdffa37' 
+  },
   { title: 'Gen AI Exchange Hackathon 2025', logo: 'https://upload.wikimedia.org/wikipedia/commons/5/51/Google_Cloud_logo.svg', logoAlt: 'Google Cloud', user: 'Gayatri Ghogare', org: 'Google Cloud & Hack2Skill', issued: 'Issued: 14/01/2026', dataTitle: 'Gen AI Exchange Hackathon 2025', dataOrg: 'Google Cloud & Hack2Skill', date: 'January 2026', desc: 'Earned a Certificate of Participation for contributing a prototype for the "Personalized Career and Skills Advisor" and advancing expertise in AI innovation aligned with India’s Viksit Bharat initiative.', tag: 'Generative AI', id: '2025H2S08GH-P1000399', img: 'https://media.licdn.com/dms/image/v2/D4D22AQHJP4aDosT4kA/feedshare-shrink_1280/B4DZvj6fRSKUAc-/0/1769055319303?e=1784160000&v=beta&t=4DtH0u-8Ukv6Mc4hJdnBh272gesbRyL2hZjVAXoXCNA', verify: 'https://www.linkedin.com/posts/gayatri-ghogare-b86948330_genai-hackathon-googlecloud-activity-7419955827555577856-8qWI/' },
   { title: 'Prompt Engineering for Career Awareness', logo: 'https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg', logoAlt: 'IBM', user: 'Gayatri Arun Ghogare', org: 'CSRBOX | IBM SkillsBuild', dataTitle: 'Prompt Engineering for Career Awareness', dataOrg: 'CSRBOX | IBM SkillsBuild', date: 'March 2026', desc: 'Mastered advanced prompt engineering techniques, LLM interaction patterns, and applying generative AI to accelerate career development and software productivity.', tag: 'Artificial Intelligence', id: 'Spring-Cert-2026', img: 'https://files.catbox.moe/4jkyud.jpg', verify: 'https://www.linkedin.com/in/gayatri-ghogare-b86948330/' },
   { title: 'Green Skills and Artificial Intelligence', logo: 'https://files.catbox.moe/olkaiv.png', logoAlt: 'Edunet Foundation', user: 'Gayatri Ghogare', org: 'Edunet Foundation | Shell | AICTE', dataTitle: 'Green Skills and Artificial Intelligence', dataOrg: 'Edunet Foundation | Shell | AICTE', date: 'February 2026', desc: 'Mastered the intersection of sustainability and AI, focusing on green technologies, carbon footprint optimization, and building intelligent solutions for environmental challenges.', tag: 'AI & Sustainability', id: 'S4F25_205137', img: 'https://files.catbox.moe/afzr8a.jfif', verify: 'https://www.linkedin.com/in/gayatri-ghogare-b86948330/' }
